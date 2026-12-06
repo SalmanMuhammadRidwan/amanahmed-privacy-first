@@ -22,7 +22,7 @@ Purwarupa sistem rekam medis Pos Kesehatan Pesantren (Poskestren) berbasis arsit
 1. **Clone repositori:**
 
    ```bash
-   git clone [https://github.com/SalmanMuhammadRidwan/amanahmed-privacy-first.git](https://github.com/SalmanMuhammadRidwan/amanahmed-privacy-first.git)
+   git clone https://github.com/SalmanMuhammadRidwan/amanahmed-privacy-first.git
    cd amanahmed-privacy-first
    ```
 
