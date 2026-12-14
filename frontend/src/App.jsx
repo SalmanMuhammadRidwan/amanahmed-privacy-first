@@ -11,7 +11,7 @@ import {
   rewrapDekForMedic,
 } from "./utils/crypto";
 
-const API = "http://localhost:4000";
+const API = import.meta.env.VITE_API_URL || "http://localhost:4000";
 const SESSION_KEY = "amanahmed_tab_session_v1";
 const LAST_ACTIVE_KEY = "amanahmed_last_active_v1";
 const IDLE_TIMEOUT_MS = 10 * 60 * 1000;
