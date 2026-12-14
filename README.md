@@ -4,6 +4,12 @@ Purwarupa sistem rekam medis Pos Kesehatan Pesantren (Poskestren) berbasis arsit
 
 ---
 
+## Tautan Proyek
+
+- **Aplikasi Live (Vercel):** https://amanahmed-privacy-first-l7uv.vercel.app
+- **API Backend:** https://amanahmed-privacy-first.vercel.app
+- **Video Demonstrasi (YouTube):** https://youtu.be/-pqBXxZY--g
+
 ## Fitur Utama & Korelasi Etika Islam
 
 - **Hybrid E2EE (RSA-OAEP 2048-bit + AES-256-GCM):** Enkripsi dilakukan penuh di browser melalui Web Crypto API sehingga server bersifat _zero-knowledge_ (implementasi _Al-Amanah_, QS. An-Nisa: 58).
